@@ -1,0 +1,7 @@
+streamlit
+python
+tranformers
+torch
+wikipedia
+HuggingFace Transformers
+DialoGPT
